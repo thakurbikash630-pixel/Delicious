@@ -12,7 +12,7 @@ export default function AboutOurRestaurant() {
       </div>
       <div className="flex sm:flex-row flex-col gap-[20px] items-center justify-between mt-[20px]">
         <div className="flex flex-col gap-[20px] w-[350px] sm:w-full">
-          <div className="text-[14px] text-[#000]">
+          <div className="text-[14px] text-[##e5e7eb]">
             Lorem ipsum, dolor sit amet consectetur adipisicing elit. Similique,
             maxime numquam? Accusantium alias hic minima inventore impedit et
             eaque exercitationem architecto perferendis eveniet atque assumenda
@@ -32,7 +32,7 @@ export default function AboutOurRestaurant() {
             incidunt reprehenderit? Vel, omnis. Odit animi reiciendis eos sequi
             quod quibusdam veritatis.
           </div>
-          <div className="text-[13px]  text-[#000]">
+          <div className="text-[13px]  text-[#0#e5e7eb]">
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim nulla
             molestiae soluta provident aliquid ducimus maxime blanditiis, hic,
             cum quo error, recusandae dignissimos magnam sapiente pariatur
